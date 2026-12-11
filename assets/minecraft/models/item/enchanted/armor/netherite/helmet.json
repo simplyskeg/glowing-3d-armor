@@ -1,8 +1,0 @@
-{
-  "parent": "minecraft:item/enchanted/armor/helmet",
-  "textures": {
-    "0": "minecraft:item/enchanted/helmet/netherite",
-    "1": "minecraft:item/outline/helmet",
-    "particle": "minecraft:item/enchanted/helmet/netherite"
-  }
-}

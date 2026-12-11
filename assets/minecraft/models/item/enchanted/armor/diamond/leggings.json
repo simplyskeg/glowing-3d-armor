@@ -1,8 +1,0 @@
-
-{
-  "parent": "minecraft:item/enchanted/armor/leggings",
-  "textures": {
-    "0": "item/enchanted/leggings/diamond",
-    "particle": "item/enchanted/leggings/diamond"
-  }
-}

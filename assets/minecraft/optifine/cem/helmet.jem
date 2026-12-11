@@ -8,6 +8,8 @@
 			"invertAxis": "xy",
 			"translate": [0, -24, 0],
 			"boxes": [
+				{"coordinates": [-1, 33, -1, 2, 3, 2], "textureOffset": [0, 3], "sizeAdd": 0.25},
+				{"coordinates": [-2, 36, -2, 4, 4, 4], "textureOffset": [48, 35]},
 				{"coordinates": [-4, 24, -4, 8, 8, 8], "textureOffset": [0, 0], "sizeAdd": 1}
 			]
 		},

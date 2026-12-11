@@ -1,0 +1,303 @@
+{
+  "version": 4,
+  "enabled": true,
+  "looks": {
+    "glowing_3d_armor_2": {
+      "name": "Glowing 3D Armor",
+      "shadeItem": false,
+      "fullbrightItem": true,
+      "outline": {
+        "enabled": true,
+        "mode": "SOLID",
+        "width": 0.2,
+        "depth": 1.0,
+        "opacity": 1.0,
+        "colors": {
+          "stops": [
+            {
+              "at": 0.0,
+              "color": "#FFD7FF"
+            }
+          ],
+          "blend": "OKLAB"
+        },
+        "axis": "VERTICAL",
+        "animation": "NONE",
+        "speed": 1.0,
+        "glint": false,
+        "emissive": true
+      },
+      "glow": {
+        "enabled": false,
+        "radius": 2.5,
+        "intensity": 0.6,
+        "falloff": "SMOOTH",
+        "colors": {
+          "stops": [
+            {
+              "at": 0.0,
+              "color": "#C9B3F5"
+            },
+            {
+              "at": 1.0,
+              "color": "#8E6FD1"
+            }
+          ],
+          "blend": "OKLAB"
+        },
+        "animation": "NONE",
+        "speed": 1.0,
+        "pulse": 0.0,
+        "pulseSpeed": 1.0,
+        "quality": 3
+      },
+      "halo": {
+        "enabled": false,
+        "shape": "SOFT",
+        "custom": "",
+        "size": 1.6,
+        "intensity": 0.6,
+        "falloff": "SMOOTH",
+        "colors": {
+          "stops": [
+            {
+              "at": 0.0,
+              "color": "#E6DCFA"
+            },
+            {
+              "at": 1.0,
+              "color": "#9677DD"
+            }
+          ],
+          "blend": "OKLAB"
+        },
+        "animation": "NONE",
+        "speed": 1.0,
+        "spin": 0.05,
+        "rays": 8,
+        "thickness": 0.25,
+        "pulse": 0.15,
+        "pulseSpeed": 0.8
+      },
+      "glyphs": {
+        "enabled": false,
+        "alphabet": "ENCHANTING",
+        "motion": "RISE",
+        "space": "ATTACHED",
+        "count": 6,
+        "size": 1.0,
+        "radius": 0.75,
+        "speed": 1.0,
+        "opacity": 0.85,
+        "colors": {
+          "stops": [
+            {
+              "at": 0.0,
+              "color": "#FFFFFF"
+            }
+          ],
+          "blend": "OKLAB"
+        },
+        "additive": true
+      },
+      "particles": {
+        "enabled": false,
+        "emitters": []
+      },
+      "light": {
+        "enabled": false,
+        "matchLook": true,
+        "color": "#B096EA",
+        "level": 10,
+        "radius": 7.0,
+        "flicker": 0.0
+      },
+      "glint": {
+        "mode": "FULL_IMAGE",
+        "matchOutline": true,
+        "colors": {
+          "stops": [
+            {
+              "at": 0.0,
+              "color": "#B096EA"
+            }
+          ],
+          "blend": "OKLAB"
+        }
+      },
+      "trail": {
+        "enabled": false,
+        "weaponsOnly": true,
+        "length": 0.42,
+        "width": 0.7,
+        "opacity": 0.85,
+        "tracer": true,
+        "shape": "ARC",
+        "lookColors": true,
+        "colors": {
+          "stops": [
+            {
+              "at": 0.0,
+              "color": "#F3E9FF"
+            },
+            {
+              "at": 0.5,
+              "color": "#B096EA"
+            },
+            {
+              "at": 1.0,
+              "color": "#6F43B7"
+            }
+          ],
+          "blend": "OKLAB"
+        },
+        "particle": "",
+        "particleAmount": 1.0,
+        "motion": "AUTO"
+      },
+      "afterimage": {
+        "enabled": false,
+        "armor": true,
+        "held": true,
+        "swings": true,
+        "lookColors": true,
+        "colors": {
+          "stops": [
+            {
+              "at": 0.0,
+              "color": "#BFE6FF"
+            },
+            {
+              "at": 0.5,
+              "color": "#6FA8FF"
+            },
+            {
+              "at": 1.0,
+              "color": "#3A55D6"
+            }
+          ],
+          "blend": "OKLAB"
+        },
+        "opacity": 0.5,
+        "life": 0.3,
+        "spacing": 0.05,
+        "minSpeed": 5.0
+      }
+    }
+  },
+  "enchantedLook": "jacaranda",
+  "onlyRealEnchantments": false,
+  "rules": [
+    {
+      "enabled": true,
+      "kind": "GROUP",
+      "target": "glowing_3d_armor",
+      "when": "ENCHANTED",
+      "look": "glowing_3d_armor_2",
+      "itemColors": false,
+      "levelMin": 0,
+      "levelMax": 0,
+      "items": [],
+      "tags": [],
+      "priority": 0
+    }
+  ],
+  "groups": {
+    "glowing_3d_armor": {
+      "name": "Glowing 3D Armor",
+      "items": [
+        "minecraft:wolf_armor",
+        "minecraft:copper_horse_armor",
+        "minecraft:iron_horse_armor",
+        "minecraft:golden_horse_armor",
+        "minecraft:diamond_horse_armor",
+        "minecraft:netherite_horse_armor",
+        "minecraft:leather_horse_armor",
+        "minecraft:iron_nautilus_armor",
+        "minecraft:golden_nautilus_armor",
+        "minecraft:diamond_nautilus_armor",
+        "minecraft:netherite_nautilus_armor",
+        "minecraft:copper_nautilus_armor"
+      ],
+      "tags": [
+        "c:armors",
+        "minecraft:enchantable/armor",
+        "c:armors/humanoid",
+        "c:armors/horse",
+        "c:armors/nautilus",
+        "minecraft:chest_armor",
+        "minecraft:enchantable/chest_armor",
+        "minecraft:enchantable/foot_armor",
+        "minecraft:enchantable/head_armor",
+        "minecraft:enchantable/leg_armor",
+        "minecraft:foot_armor",
+        "minecraft:head_armor",
+        "minecraft:leg_armor",
+        "minecraft:piglin_safe_armor",
+        "minecraft:trimmable_armor",
+        "c:armors/wolf"
+      ]
+    }
+  },
+  "styles": [
+    "glowing_3d_armor_2"
+  ],
+  "auto": {
+    "smartEnchanted": false,
+    "rareItems": true,
+    "minRarity": 1,
+    "families": false,
+    "base": "auto_base",
+    "texturePalette": true,
+    "familyOverrides": {}
+  },
+  "contexts": {
+    "firstPerson": true,
+    "particlesFirstPerson": true,
+    "thirdPerson": true,
+    "dropped": true,
+    "itemFrames": true,
+    "otherEntities": true,
+    "armor": true,
+    "gui": false,
+    "guiOutline": true,
+    "guiGlow": false,
+    "guiHalo": false,
+    "guiGlyphs": false,
+    "guiShading": true,
+    "overridePackOutlines": true
+  },
+  "performance": {
+    "maxParticles": 800,
+    "maxVanillaPerSecond": 120,
+    "effectDistance": 48.0,
+    "outlineDistance": 96.0
+  },
+  "lights": {
+    "enabled": true,
+    "builtIn": true,
+    "strength": 1.0,
+    "maxSources": 8,
+    "lambDynamicLights": true,
+    "irisHandLight": true,
+    "polytone": true
+  },
+  "trails": {
+    "enabled": true,
+    "others": true,
+    "firstPerson": true,
+    "impacts": true
+  },
+  "shares": "items",
+  "afterimages": {
+    "enabled": true,
+    "others": true
+  },
+  "trims": {
+    "enabled": false,
+    "pulse": false,
+    "strength": 1.0,
+    "speed": 0.5,
+    "depth": 0.8
+  }
+}

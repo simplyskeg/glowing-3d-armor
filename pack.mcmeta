@@ -1,16 +1,11 @@
 {
   "pack": {
-    "description": "§b§l3D Armor With Outlines!\n§r§7V1.2.2 | by Tixul",
+    "description": "§b§l3D Armor With Outlines!\n§r§7V1.3 | by Tixul",
     "min_format": 65, 
     "max_format": 128
   },
   "overlays": {
     "entries": [
-      { 
-        "directory": "1-21-11",
-        "min_format": 67, 
-        "max_format": 75
-      },
       {
         "directory": "26-1",
         "min_format": 76, 

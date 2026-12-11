@@ -1,4 +1,5 @@
 {
+  "keepShaders": true,
   "item": {
     "chestplates": {
       "kind": "INGREDIENT",
